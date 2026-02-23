@@ -1,0 +1,17 @@
+{
+  "domain": "allpowers",
+  "name": "Allpowers BLE",
+  "version": "1.0.0",
+  "bluetooth": [
+    {
+      "local_name": "AP S*"
+    }
+  ],
+  "codeowners": ["@9madninjaskillz"],
+  "config_flow": true,
+  "dependencies": ["bluetooth"],
+  "documentation": "https://github.com/madninjaskillz/ha-allpowers-ble",
+  "integration_type": "device",
+  "iot_class": "local_push",
+  "requirements": ["bluetooth-data-tools==1.28.4", "allpowers-ble==0.0.2"]
+}

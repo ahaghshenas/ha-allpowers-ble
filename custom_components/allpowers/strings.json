@@ -1,0 +1,38 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "data": {
+          "address": "Bluetooth address"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Unable to connect",
+      "unknown": "Unexpected error"
+    },
+    "abort": {
+      "not_supported": "Device not supported",
+      "already_in_progress": "Configuration already in progress",
+      "already_configured": "Device is already configured",
+      "no_unconfigured_devices": "No unconfigured devices found",
+      "no_devices_found": "No devices found"
+    }
+  },
+  "entity": {
+    "sensor": {
+      "watts_export": {
+        "name": "Power Export"
+      },
+      "watts_import": {
+        "name": "Power Import"
+      },
+      "minutes_remain": {
+        "name": "Minutes Remaining"
+      },
+      "percent_remain": {
+        "name": "Battery"
+      }
+    }
+  }
+}
