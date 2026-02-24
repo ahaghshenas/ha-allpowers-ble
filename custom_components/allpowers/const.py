@@ -2,4 +2,4 @@
 
 DOMAIN = "allpowers"
 
-LOCAL_NAMES = {"ALLPOWERS-S300"}
+LOCAL_NAMES = {"AP S"}
