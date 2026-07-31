@@ -2,7 +2,7 @@
 
 import logging
 
-from allpowers_ble import AllpowersBLE, models
+from .ble_lib import AllpowersBLE, models
 
 from homeassistant.core import HomeAssistant, callback
 from homeassistant.helpers.update_coordinator import DataUpdateCoordinator

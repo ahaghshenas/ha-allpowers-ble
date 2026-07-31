@@ -2,7 +2,6 @@
 
 import logging
 
-from allpowers_ble import AllpowersBLE
 from bleak.exc import BleakError
 from bleak_retry_connector import get_device
 
@@ -13,11 +12,12 @@ from homeassistant.const import CONF_ADDRESS, EVENT_HOMEASSISTANT_STOP, Platform
 from homeassistant.core import Event, HomeAssistant, callback
 from homeassistant.exceptions import ConfigEntryNotReady
 
+from .ble_lib import AllpowersBLE
 from .const import DOMAIN
 from .coordinator import AllpowersBLECoordinator
 from .models import AllpowersBLEData
 
-PLATFORMS: list[Platform] = [Platform.SENSOR]
+PLATFORMS: list[Platform] = [Platform.SELECT, Platform.SENSOR, Platform.SWITCH]
 
 _LOGGER = logging.getLogger(__name__)
 
@@ -42,6 +42,8 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
         raise ConfigEntryNotReady(
             f"Could not initialise Allpowers device with address {address}"
         ) from exc
+
+
 
     @callback
     def _async_update_ble(

@@ -4,7 +4,7 @@ from __future__ import annotations
 import logging
 from typing import Any
 
-from allpowers_ble import BLEAK_EXCEPTIONS, AllpowersBLE
+from .ble_lib import BLEAK_EXCEPTIONS, AllpowersBLE
 from bluetooth_data_tools import human_readable_name
 import voluptuous as vol
 

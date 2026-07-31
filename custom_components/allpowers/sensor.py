@@ -1,6 +1,6 @@
 """Allpowers BLE integration sensor platform."""
 
-from allpowers_ble import AllpowersBLE
+from .ble_lib import AllpowersBLE
 
 from homeassistant.components.sensor import (
     SensorDeviceClass,
@@ -9,7 +9,7 @@ from homeassistant.components.sensor import (
     SensorStateClass,
 )
 from homeassistant.config_entries import ConfigEntry
-from homeassistant.const import PERCENTAGE, UnitOfPower, UnitOfTime
+from homeassistant.const import PERCENTAGE, UnitOfFrequency, UnitOfPower, UnitOfTime
 from homeassistant.core import HomeAssistant, callback
 from homeassistant.helpers import device_registry as dr
 from homeassistant.helpers.device_registry import DeviceInfo
@@ -63,11 +63,23 @@ PERCENTAGE_REMAINING_DESCRIPTION = SensorEntityDescription(
     name="Percent Remaining",
 )
 
+FREQUENCY_DESCRIPTION = SensorEntityDescription(
+    key="ac_frequency_hz",
+    translation_key="ac_frequency_hz",
+    device_class=SensorDeviceClass.FREQUENCY,
+    entity_registry_enabled_default=True,
+    entity_registry_visible_default=True,
+    native_unit_of_measurement=UnitOfFrequency.HERTZ,
+    state_class=SensorStateClass.MEASUREMENT,
+    name="AC Frequency",
+)
+
 SENSOR_DESCRIPTIONS = [
     WATTS_IMPORT_DESCRIPTION,
     WATTS_EXPORT_DESCRIPTION,
     MINUTES_REMAINING_DESCRIPTION,
     PERCENTAGE_REMAINING_DESCRIPTION,
+    FREQUENCY_DESCRIPTION,
 ]
 
 

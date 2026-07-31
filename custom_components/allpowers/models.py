@@ -3,7 +3,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 
-from allpowers_ble import AllpowersBLE
+from .ble_lib import AllpowersBLE
 
 from .coordinator import AllpowersBLECoordinator
 

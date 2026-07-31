@@ -32,6 +32,29 @@
       },
       "percent_remain": {
         "name": "Battery"
+      },
+      "ac_frequency_hz": {
+        "name": "AC Frequency"
+      }
+    },
+    "switch": {
+      "ac_on": {
+        "name": "AC Output"
+      },
+      "dc_on": {
+        "name": "DC Output"
+      },
+      "light_on": {
+        "name": "Light"
+      }
+    },
+    "select": {
+      "ac_frequency_select": {
+        "name": "AC Frequency",
+        "options": {
+          "50": "50 Hz",
+          "60": "60 Hz"
+        }
       }
     }
   }
