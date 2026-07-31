@@ -44,11 +44,11 @@ WATTS_IMPORT_DESCRIPTION = SensorEntityDescription(
 MINUTES_REMAINING_DESCRIPTION = SensorEntityDescription(
     key="minutes_remain",
     translation_key="minutes_remain",
-    device_class=SensorDeviceClass.BATTERY,
+    device_class=SensorDeviceClass.DURATION,
     entity_registry_enabled_default=True,
     entity_registry_visible_default=True,
     native_unit_of_measurement=UnitOfTime.MINUTES,
-    state_class=SensorStateClass.TOTAL,
+    state_class=SensorStateClass.MEASUREMENT,
     name="Minutes Remaining",
 )
 
@@ -59,7 +59,7 @@ PERCENTAGE_REMAINING_DESCRIPTION = SensorEntityDescription(
     entity_registry_enabled_default=True,
     entity_registry_visible_default=True,
     native_unit_of_measurement=PERCENTAGE,
-    state_class=SensorStateClass.TOTAL,
+    state_class=SensorStateClass.MEASUREMENT,
     name="Percent Remaining",
 )
 
